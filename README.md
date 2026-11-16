@@ -2,6 +2,10 @@
 
 Version: 0.1.0
 
+Repository: https://github.com/Taozw410/asv-repro-benchmark
+
+Release: https://github.com/Taozw410/asv-repro-benchmark/releases/tag/v0.1.0
+
 This package turns the Paper 5 adjudication logic into a small, reusable
 command-line benchmark. It is intentionally scoped as a reproducible research
 prototype, not as a mature community software platform.
@@ -68,6 +72,12 @@ After installation, the equivalent entry point is:
 asv-repro run --input examples/basic --output out
 ```
 
+Install the release wheel directly:
+
+```bash
+pip install https://github.com/Taozw410/asv-repro-benchmark/releases/download/v0.1.0/asv_repro_benchmark-0.1.0-py3-none-any.whl
+```
+
 ## Output
 
 - `adjudication.csv`: primer, orientation, mapping, and window decision per
@@ -101,5 +111,5 @@ or diagnostic utility. Null p-values are design-conditional Monte Carlo
 estimates. A failed download or unmapped sequence must not be written as a
 negative observation. Reference taxonomy is outside this package.
 
-The repository license, author metadata, public URL, and DOI require author
-confirmation before external publication.
+The repository license, author metadata, and archival DOI require author
+confirmation.
