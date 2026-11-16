@@ -1,0 +1,4 @@
+project_id,platform_cluster,marker,region,reference_id,window_start,window_end,primer_fwd,primer_rev,min_samples_per_supported_project
+P1,C1,16S,toy_region,toy_ref,70,170,AGAGTTTGATCCTGGCTCAG,GGACTACAGGGGTATCTAAT,2
+P2,C2,16S,toy_region,toy_ref,70,170,AGAGTTTGATCCTGGCTCAG,GGACTACAGGGGTATCTAAT,2
+P3,C3,16S,toy_region,toy_ref,70,170,AGAGTTTGATCCTGGCTCAG,GGACTACAGGGGTATCTAAT,2
