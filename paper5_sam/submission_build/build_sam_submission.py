@@ -491,7 +491,7 @@ def main() -> None:
     captions = parse_captions(SRC / "Figure_Captions_SAM.md")
     markdown_to_docx(
         SRC / "Manuscript_SAM.md",
-        OUT / "01_Manuscript" / "Manuscript_SAM.docx",
+        OUT / "01_Manuscript" / "Manuscript_SAM_v0.2.0.docx",
         manuscript=True,
         captions=captions,
     )

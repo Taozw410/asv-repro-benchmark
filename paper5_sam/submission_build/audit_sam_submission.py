@@ -65,6 +65,7 @@ def main() -> None:
         p
         for d in SUBMISSION_DIRS
         for p in (PKG / d).glob("*.docx")
+        if not (d == "01_Manuscript" and p.name == "Manuscript_SAM.docx")
     )
     forbidden_patterns = {
         "backtick": re.compile(r"`"),
@@ -109,7 +110,8 @@ def main() -> None:
             }
         )
 
-    manuscript = all_texts["01_Manuscript/Manuscript_SAM.docx"]
+    manuscript_key = "01_Manuscript/Manuscript_SAM_v0.2.0.docx"
+    manuscript = all_texts[manuscript_key]
     abstract = re.search(r"Abstract\s+(.*?)\s+Keywords:", manuscript, re.S)
     if not abstract:
         errors.append("Could not parse abstract from manuscript DOCX")
@@ -135,7 +137,7 @@ def main() -> None:
         errors.append("References missing DOI: " + ", ".join(missing_doi))
 
     manuscript_meta = next(
-        r for r in reports if r["file"] == "01_Manuscript/Manuscript_SAM.docx"
+        r for r in reports if r["file"] == manuscript_key
     )["structure"]
     if manuscript_meta["line_number_sections"] != manuscript_meta["sections"]:
         errors.append("Line numbering does not cover every manuscript section")
