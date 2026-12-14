@@ -1,0 +1,33 @@
+﻿candidate_id,candidate_label,project,evidence_source,exact_positive_biosamples,eligible_rhizosphere_biosamples,match_window,project_has_two_plus,included_in_strict_rhizosphere
+75f589d1c98e96ac,75f589,PRJDB20184,Prior exact-support scan,1,2,Full 407 bp,No,Yes
+75f589d1c98e96ac,75f589,PRJNA1254931,Prior exact-support scan,8,36,Full 407 bp,Yes,Yes
+75f589d1c98e96ac,75f589,PRJNA782652,Prior exact-support scan,3,15,Full 407 bp,Yes,Yes
+75f589d1c98e96ac,75f589,PRJNA993418,Prior exact-support scan,2,11,Full 407 bp,Yes,Yes
+75f589d1c98e96ac,75f589,PRJNA1512464,Completed DADA2,3,96,Full 407 bp,Yes,Yes
+75f589d1c98e96ac,75f589,PRJNA1410387,Completed DADA2,0,52,Full 407 bp,No,No exact detection
+75f589d1c98e96ac,75f589,PRJNA1499978,Completed DADA2,0,3,Full 407 bp,No,No exact detection
+75f589d1c98e96ac,75f589,PRJNA1294414,Completed DADA2,1,1,Observable 404-bp suffix,No,No: technical run
+ab7b614ee54e5a82,ab7b61,PRJDB20184,Prior exact-support scan,1,2,Full 407 bp,No,Yes
+ab7b614ee54e5a82,ab7b61,PRJNA1254931,Prior scan: not detected,0,36,Full 407 bp,No,No exact detection
+ab7b614ee54e5a82,ab7b61,PRJNA782652,Prior exact-support scan,1,15,Full 407 bp,No,Yes
+ab7b614ee54e5a82,ab7b61,PRJNA993418,Prior exact-support scan,1,11,Full 407 bp,No,Yes
+ab7b614ee54e5a82,ab7b61,PRJNA1512464,Completed DADA2,7,96,Full 407 bp,Yes,Yes
+ab7b614ee54e5a82,ab7b61,PRJNA1410387,Completed DADA2,0,52,Full 407 bp,No,No exact detection
+ab7b614ee54e5a82,ab7b61,PRJNA1499978,Completed DADA2,0,3,Full 407 bp,No,No exact detection
+ab7b614ee54e5a82,ab7b61,PRJNA1294414,Completed DADA2,0,1,Observable 404-bp suffix,No,No: technical run
+d1918b1795fed4dc,d1918b,PRJDB20184,Prior scan: not detected,0,2,Full 407 bp,No,No exact detection
+d1918b1795fed4dc,d1918b,PRJNA1254931,Prior exact-support scan,1,36,Full 407 bp,No,Yes
+d1918b1795fed4dc,d1918b,PRJNA782652,Prior exact-support scan,2,15,Full 407 bp,Yes,Yes
+d1918b1795fed4dc,d1918b,PRJNA993418,Prior exact-support scan,2,11,Full 407 bp,Yes,Yes
+d1918b1795fed4dc,d1918b,PRJNA1512464,Completed DADA2,1,96,Full 407 bp,No,Yes
+d1918b1795fed4dc,d1918b,PRJNA1410387,Completed DADA2,1,52,Full 407 bp,No,Yes
+d1918b1795fed4dc,d1918b,PRJNA1499978,Completed DADA2,1,3,Full 407 bp,No,No: non-rhizosphere sample
+d1918b1795fed4dc,d1918b,PRJNA1294414,Completed DADA2,0,1,Observable 404-bp suffix,No,No: technical run
+36cbb340d202d9c6,36cbb3,PRJDB20184,Prior scan: not detected,0,2,Full 407 bp,No,No exact detection
+36cbb340d202d9c6,36cbb3,PRJNA1254931,Prior scan: not detected,0,36,Full 407 bp,No,No exact detection
+36cbb340d202d9c6,36cbb3,PRJNA782652,Prior scan: not detected,0,15,Full 407 bp,No,No exact detection
+36cbb340d202d9c6,36cbb3,PRJNA993418,Prior scan: not detected,0,11,Full 407 bp,No,No exact detection
+36cbb340d202d9c6,36cbb3,PRJNA1512464,Completed DADA2,0,96,Full 407 bp,No,No exact detection
+36cbb340d202d9c6,36cbb3,PRJNA1410387,Completed DADA2,0,52,Full 407 bp,No,No exact detection
+36cbb340d202d9c6,36cbb3,PRJNA1499978,Completed DADA2,0,3,Full 407 bp,No,No exact detection
+36cbb340d202d9c6,36cbb3,PRJNA1294414,Completed DADA2,0,1,Observable 404-bp suffix,No,No: technical run

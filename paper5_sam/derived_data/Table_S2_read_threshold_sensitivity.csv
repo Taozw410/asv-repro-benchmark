@@ -1,0 +1,5 @@
+﻿candidate_id,candidate_label,projects_with_repeat_ge_1_reads,projects_with_repeat_ge_2_reads,projects_with_repeat_ge_3_reads,projects_with_repeat_ge_5_reads,projects_with_repeat_ge_10_reads
+75f589d1c98e96ac,75f589,4,2,2,0,0
+ab7b614ee54e5a82,ab7b61,1,1,1,1,1
+d1918b1795fed4dc,d1918b,2,1,1,0,0
+36cbb340d202d9c6,36cbb3,0,0,0,0,0
