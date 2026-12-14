@@ -1,0 +1,4 @@
+built_submission/
+qa/
+__pycache__/
+*.pyc
