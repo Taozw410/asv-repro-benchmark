@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "asv-repro-benchmark"
-version = "0.1.0"
+version = "0.2.0"
 description = "Auditable cross-study ASV reproducibility benchmark"
 readme = "README.md"
 requires-python = ">=3.10"

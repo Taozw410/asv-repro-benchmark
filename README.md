@@ -1,10 +1,10 @@
 # ASV Reproducibility Benchmark CLI
 
-Version: 0.1.0
+Version: 0.2.0
 
 Repository: https://github.com/Taozw410/asv-repro-benchmark
 
-Release: https://github.com/Taozw410/asv-repro-benchmark/releases/tag/v0.1.0
+Previous CLI release: https://github.com/Taozw410/asv-repro-benchmark/releases/tag/v0.1.0
 
 This package turns the Paper 5 adjudication logic into a small, reusable
 command-line benchmark. It is intentionally scoped as a reproducible research
@@ -113,3 +113,14 @@ negative observation. Reference taxonomy is outside this package.
 
 The repository license, author metadata, and archival DOI require author
 confirmation.
+
+## Version 0.2.0: Paper 5 SAM reproducibility materials
+
+Version 0.2.0 retains the reusable benchmark CLI and adds the complete manuscript-specific materials under `paper5_sam/`:
+
+- complete project-specific DADA2, taxonomy, candidate-scan and evidence-chain analysis scripts;
+- derived candidate, sensitivity and quality-control tables;
+- canonical manuscript source and figures;
+- a portable editable-DOCX builder and submission hygiene auditor.
+
+See `paper5_sam/README.md` for the scope and rebuild commands. This source update does not change the v0.1.0 command-line algorithm.
