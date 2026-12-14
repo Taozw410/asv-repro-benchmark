@@ -72,6 +72,7 @@ def main() -> None:
         "chinese": re.compile(r"[\u4e00-\u9fff]"),
         "workspace_path": re.compile(r"D:\\CodexWork|/CodexWork|输出/|脚本/|AGENTS\.md"),
         "old_journal": re.compile(r"Soil Ecology Letters|EJSB|Environmental Journal of Soil Biology|Applied Soil Ecology"),
+        "old_code_url": re.compile(r"gitee\.com", re.I),
         "placeholder": re.compile(r"\[[^\]]{0,90}\]|\bTBD\b|TODO|FIXME|AUTHOR_INPUT_NEEDED|to be completed|date of submission", re.I),
         "worknote": re.compile(r"should be confirmed|to be checked|author decision|this round|draft version|for internal use", re.I),
         "markdown_rule": re.compile(r"\*\*Table|\*[^*]+\*"),
